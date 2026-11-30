@@ -67,6 +67,14 @@ window.POPROOM_CONFIG = {
     spaCombo: "599 บาท"
   },
 
-  // 4. รูปภาพแกลเลอรี (Real Portfolio Photos are wired directly in index.html #gallery-grid)
+  // 4. ระบบติดตามผลโฆษณาและสถิติเว็บ (Meta Pixel & GA4 — วาง ID แล้วระบบทำงานอัตโนมัติ)
+  tracking: {
+    metaPixelId: "",        // ใส่เลข Meta Pixel ID เช่น "123456789012345" เมื่อสร้างใน Events Manager แล้ว
+    ga4MeasurementId: "",   // ใส่รหัส GA4 เช่น "G-XXXXXXXXXX" (ไม่บังคับ)
+    messengerPrefillTh: "สวัสดีค่ะ สนใจจองคิวทำเล็บ POP ROOM Studio วันที่ ... เวลา ... น. ค่ะ",
+    messengerPrefillEn: "Hi POP ROOM Studio! I'd like to book a nail appointment on ... at ..."
+  },
+
+  // 5. รูปภาพแกลเลอรี (Real Portfolio Photos are wired directly in index.html #gallery-grid)
   gallery: []
 };
