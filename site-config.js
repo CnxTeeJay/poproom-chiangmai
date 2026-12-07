@@ -19,7 +19,7 @@ window.POPROOM_CONFIG = {
   lemon8Url: "https://www.lemon8-app.com/discover/pop%20room%20studio%20chiang%20mai",
   tiktokHandle: "@popwara219",
   tiktokUrl: "https://www.tiktok.com/@popwara219",
-  googleMapsUrl: "https://maps.app.goo.gl/mrtoSmJYkp8KDuG86",
+  googleMapsUrl: "https://maps.app.goo.gl/vPuC7QW7R7NKLhC49",
   googleReviewUrl: "https://g.page/r/CYNl-KMQV7G4EAE/review",
   websiteUrl: "https://cnxteejay.github.io/poproom-chiangmai/",
 
