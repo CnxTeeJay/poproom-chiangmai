@@ -3,7 +3,7 @@
  * POP ROOM Studio — Nail Salon | SITE CONFIGURATION
  * ============================================================================
  * ข้อมูลจริงของร้านที่ยืนยันแล้ว (Confirmed Owner Data)
- * ช่องทางติดต่ออย่างเป็นทางการ: Phone, Facebook Page / Messenger, Instagram, Lemon8
+ * ช่องทางติดต่ออย่างเป็นทางการ: Phone, Facebook Page / Messenger, Instagram, Lemon8, TikTok
  * (NO LINE / NO WhatsApp)
  * ============================================================================
  */
@@ -17,6 +17,8 @@ window.POPROOM_CONFIG = {
   instagramUrl: "https://www.instagram.com/pop_room219/",
   lemon8Label: "POP ROOM Studio",
   lemon8Url: "https://www.lemon8-app.com/discover/pop%20room%20studio%20chiang%20mai",
+  tiktokHandle: "@pop_room219",
+  tiktokUrl: "https://www.tiktok.com/@pop_room219",
   googleMapsUrl: "https://maps.app.goo.gl/mrtoSmJYkp8KDuG86",
   googleReviewUrl: "https://g.page/r/CYNl-KMQV7G4EAE/review",
   websiteUrl: "https://cnxteejay.github.io/poproom-chiangmai/",

@@ -113,7 +113,7 @@
           if (cfg.phoneHref) target.telephone = "+66629832615";
           if (cfg.openingHoursSchema) target.openingHours = cfg.openingHoursSchema;
           if (cfg.googleMapsUrl) target.hasMap = cfg.googleMapsUrl;
-          var sameAs = [cfg.facebookUrl, cfg.instagramUrl, cfg.lemon8Url, cfg.googleMapsUrl].filter(function (u) {
+          var sameAs = [cfg.facebookUrl, cfg.instagramUrl, cfg.lemon8Url, cfg.tiktokUrl, cfg.googleMapsUrl].filter(function (u) {
             return u && u.indexOf("{") === -1;
           });
           if (sameAs.length) target.sameAs = sameAs;
@@ -155,6 +155,8 @@
         trackConversion("phone", label, utm);
       } else if (href.indexOf("instagram.com/") !== -1) {
         trackConversion("instagram", label, utm);
+      } else if (href.indexOf("tiktok.com/") !== -1) {
+        trackConversion("tiktok", label, utm);
       } else if (href.indexOf("facebook.com/") !== -1) {
         trackConversion("facebook", label, utm);
       } else if (href.indexOf("maps.app.goo.gl") !== -1 || href.indexOf("google.com/maps") !== -1) {
